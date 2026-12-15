@@ -1,0 +1,7 @@
+# File Konfigurasi Sensitif Firebase
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+lib/firebase_options.dart
+*.jks
+*.keystore
+key.properties
