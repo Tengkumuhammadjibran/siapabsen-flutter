@@ -55,3 +55,4 @@ lib/firebase_options.dart
 *.keystore
 key.properties
 .env
+android/local.properties
